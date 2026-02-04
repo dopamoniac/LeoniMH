@@ -1,0 +1,105 @@
+
+export type Lang = 'fr' | 'ar';
+
+export const translations = {
+  fr: {
+    // Navigation
+    'war-room': 'Salle de pilotage (DPM)',
+    'kpi-studio': 'KPI Studio',
+    'abnormality': 'Abnormalités & Actions',
+    'ci-hub': 'CI / Kaizen Hub',
+    'vsm-studio': 'VSM Studio',
+    'projects': 'Portfolio Projets',
+    'reports': 'Centre de Rapports',
+    'files': 'Partage de Fichiers',
+    'admin': 'Administration',
+    // War Room
+    'war-room-title': 'Tableau de Pilotage Quotidien',
+    'war-room-subtitle': 'LEONI Menzel Hayet • Performance War Room',
+    'today-problems': 'Problèmes Majeurs du Jour',
+    'sqdcm-s': 'Sécurité',
+    'sqdcm-q': 'Qualité',
+    'sqdcm-d': 'Livraison',
+    'sqdcm-c': 'Coût',
+    'sqdcm-m': 'Moral',
+    'healthy': 'Sain',
+    'at-risk': 'À Risque',
+    'critical': 'Critique',
+    'target': 'Cible',
+    'decisions-req': 'Décisions Requises Aujourd\'hui',
+    'manpower-gap': 'Écart de Main d\'Œuvre',
+    'validate-action': 'Valider le Plan d\'Action',
+    'elapsed': 'Temps écoulé',
+    'status-containing': 'Statut: En cours de confinement',
+    'rca-validated': 'RCA Validé',
+    'open-analysis': 'Ouvrir le Tableau d\'Analyse',
+    'management-log': 'Journal de Management',
+    // General
+    'search': 'Rechercher...',
+    'director': 'Directeur',
+    'shift': 'Équipe',
+    'zone': 'Zone',
+    'all-factory': 'Toute l\'usine',
+    'log-suggestion': 'Log Suggestion',
+    'new-entry': 'Nouvelle Saisie',
+    'close': 'Fermer',
+    'cancel': 'Annuler',
+    'save': 'Enregistrer',
+    'actions': 'Actions',
+    'severity': 'Sévérité',
+    'analysis': 'Analyse',
+  },
+  ar: {
+    // Navigation
+    'war-room': 'غرفة القيادة (DPM)',
+    'kpi-studio': 'ستوديو مؤشرات الأداء',
+    'abnormality': 'العيوب والإجراءات',
+    'ci-hub': 'مركز التحسين (كايزن)',
+    'vsm-studio': 'ستوديو خرائط القيمة',
+    'projects': 'محفظة المشاريع',
+    'reports': 'مركز التقارير',
+    'files': 'مشاركة الملفات',
+    'admin': 'الإدارة / البيانات الأساسية',
+    // War Room
+    'war-room-title': 'لوحة الإدارة اليومية',
+    'war-room-subtitle': 'ليوني منزل حياة • غرفة حرب الأداء',
+    'today-problems': 'المشاكل الرئيسية اليوم',
+    'sqdcm-s': 'السلامة',
+    'sqdcm-q': 'الجودة',
+    'sqdcm-d': 'التسليم',
+    'sqdcm-c': 'التكلفة',
+    'sqdcm-m': 'الروح المعنوية',
+    'healthy': 'سليم',
+    'at-risk': 'في خطر',
+    'critical': 'حرج',
+    'target': 'الهدف',
+    'decisions-req': 'القرارات المطلوبة اليوم',
+    'manpower-gap': 'نقص العمالة',
+    'validate-action': 'اعتماد خطة العمل',
+    'elapsed': 'الوقت المنقضي',
+    'status-containing': 'الحالة: قيد الاحتواء',
+    'rca-validated': 'تم التحقق من السبب الجذري',
+    'open-analysis': 'فتح لوحة التحليل',
+    'management-log': 'سجل الإدارة',
+    // General
+    'search': 'بحث...',
+    'director': 'مدير',
+    'shift': 'الوردية',
+    'zone': 'المنطقة',
+    'all-factory': 'المصنع بالكامل',
+    'log-suggestion': 'تسجيل اقتراح',
+    'new-entry': 'إدخال جديد',
+    'close': 'إغلاق',
+    'cancel': 'إلغاء',
+    'save': 'حفظ',
+    'actions': 'الإجراءات',
+    'severity': 'الخطورة',
+    'analysis': 'التحليل',
+  }
+};
+
+export const useTranslate = (lang: Lang) => {
+  return (key: keyof typeof translations['fr']) => {
+    return translations[lang][key] || key;
+  };
+};

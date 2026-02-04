@@ -1,0 +1,7 @@
+{
+  "name": "LEONI OPEX War Room - Menzel Hayet",
+  "description": "Professional Operation Excellence Management System for automotive wiring harness manufacturing, featuring SQDCM cockpit, KPI Studio, VSM Mapping, and CI Hub.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
